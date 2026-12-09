@@ -547,3 +547,20 @@ body {
 }
 @keyframes slide-xs { from { transform: translate(0, 0); } to { transform: translate(4px, 0); } }
 @media (prefers-reduced-motion: reduce) { .keeper-launch { transition: none; } }
+
+/* ---------- Open source ---------- */
+.oss { padding: 120px 0 40px; }
+.oss-grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 18px; }
+.oss-card { display: flex; flex-direction: column; gap: 10px; padding: 26px; border-radius: var(--r-card, 28px);
+  background: var(--glass); -webkit-backdrop-filter: var(--blur); backdrop-filter: var(--blur); border: 1px solid var(--glass-edge); box-shadow: var(--glass-shadow);
+  transition: border-color .2s, transform .2s; }
+.oss-card:hover { border-color: rgba(45, 212, 191, .45); transform: translateY(-2px); }
+.oss-card h3 { font-size: 1.3rem; font-weight: 750; font-stretch: 110%; letter-spacing: -0.015em; }
+.oss-card p { color: var(--ink-dim); flex: 1; }
+.oss-links { display: flex; align-items: center; gap: 18px; margin-top: 6px; }
+.btn-sm { padding: 10px 20px; font-size: 15px; }
+.oss-code { color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; }
+.oss-code:hover { color: var(--accent-hot); }
+.oss-lib { background: transparent; border-style: dashed; box-shadow: none; }
+@media (max-width: 640px) { .oss { padding: 80px 0 20px; } }
+@media (prefers-reduced-motion: reduce) { .oss-card { transition: none; } .oss-card:hover { transform: none; } }
