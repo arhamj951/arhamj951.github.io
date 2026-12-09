@@ -7,173 +7,239 @@
 <meta name="description" content="I build and grow the things founders and operators need — technical, operational, or go-to-market. Based in Lahore, Pakistan.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <header class="site-nav">
   <div class="nav-inner" id="navInner">
-    <div class="brand">Arham <span>Jamshaid</span></div>
-    <nav class="links">
-      <a href="#now">Now</a>
-      <a href="#work">Work</a>
+    <a class="brand" href="#top" aria-label="Arham Jamshaid, back to top">
+      <svg class="mark" viewBox="0 0 30 24" aria-hidden="true"><path d="M4 22 L12 2 M12 22 L20 2 M20 22 L28 2"/></svg>
+      <span>Arham Jamshaid</span>
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#work">Contracts</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a href="#contact" class="nav-cta">Say hello</a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">Menu</button>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobilePanel">Menu</button>
   </div>
   <div class="mobile-panel" id="mobilePanel">
-    <a href="#now">Now</a>
-    <a href="#work">Work</a>
+    <a href="#work">Contracts</a>
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
   </div>
 </header>
 
-<section class="hero">
-  <div class="light-streak"></div>
-  <div class="grain-vignette"></div>
+<main id="top">
+
+<section class="hero" id="hero">
+  <div class="hero-glow" aria-hidden="true"></div>
   <div class="wrap">
-    <div class="hero-byline">Lahore, Pakistan. Software developer and technical generalist.</div>
-    <h1 class="headline">I build the things people need built, then stick around to grow them.</h1>
-    <p class="hero-sub">You deal with me directly — no account manager, no ticket queue. Open to full-time, contract, or partner work: technical, operational, or go-to-market.</p>
-    <div class="hero-ctas">
-      <a href="mailto:arhamj951@gmail.com" class="btn btn-primary">Say hello</a>
-      <a href="#work" class="btn btn-ghost">See the work</a>
+    <p class="hero-byline">Lahore, Pakistan. Software developer and technical generalist.</p>
+    <div class="cut" aria-label="I build the things people need built, then stick around to grow them." role="heading" aria-level="1">
+      <span class="cut-a" aria-hidden="true">I build the things people need built, then stick around to grow them.</span>
+      <span class="cut-b" aria-hidden="true">I build the things people need built, then stick around to grow them.</span>
+      <svg class="cut-line" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="-2" y1="74" x2="102" y2="36"/></svg>
+      <svg class="cut-trail" aria-hidden="true"><line/></svg>
+    </div>
+    <p class="cut-hint" aria-hidden="true">Drag across the headline to cut it.</p>
+    <div class="hero-foot">
+      <p class="hero-sub">You deal with me directly — no account manager, no ticket queue. Open to full-time, contract, or partner work: technical, operational, or go-to-market.</p>
+      <div class="hero-ctas">
+        <a href="mailto:arhamj951@gmail.com" class="btn btn-primary">Say hello</a>
+        <a href="#work" class="btn btn-ghost">See the contracts</a>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="now" class="now-section">
-  <div class="wrap">
+<section class="now">
+  <div class="wrap now-grid">
+    <h2 class="now-title">On the board right now</h2>
     <ul class="now-list">
-      <li><a href="#tixters"><strong>Tixters</strong></a> — ticketing platform I built for a US event promoter. Live and processing real tickets six months after kickoff, zero downtime since.</li>
-      <li><a href="#feather"><strong>Feather Footwear</strong></a> — a DTC shoe brand I co-founded. Profitable within four months, 8.7× on Meta Ads.</li>
-      <li><a href="#malik"><strong>Malik Landscape &amp; Designs</strong></a> — acting as an outsourced growth and business partner since May 2026.</li>
-      <li><a href="#nwp"><strong>NWP Group &amp; PMC</strong></a> — built their managed IT function from scratch since April 2026.</li>
-      <li class="now-day">Day job: full-stack engineer at DeltaLabs, on a healthcare platform used by over a million patients.</li>
+      <li><a href="#tixters">Tixters</a> Ticketing platform for a US event promoter. Live six months after kickoff, zero downtime since.</li>
+      <li><a href="#feather">Feather Footwear</a> DTC shoe brand I co-founded. Profitable within four months, 8.7× on Meta Ads.</li>
+      <li><a href="#malik">Malik Landscape &amp; Designs</a> Outsourced growth and business partner since May 2026.</li>
+      <li><a href="#nwp">NWP Group &amp; PMC</a> Built their managed IT function from scratch since April 2026.</li>
+      <li class="now-day">Day job: full-stack engineer at <a href="#deltalabs">DeltaLabs</a>, on a healthcare platform used by US hospitals and clinicians.</li>
     </ul>
   </div>
 </section>
 
-<section id="work">
+<section id="work" class="work">
   <div class="wrap">
-    <div class="section-head">
-      <h2 class="section-title">A few things I've built and run</h2>
-      <p class="section-desc">Four, in some detail. Each one I took from a real problem to something live, and stayed involved after.</p>
-    </div>
+    <header class="section-head">
+      <h2 class="section-title">Contracts taken</h2>
+      <p class="section-desc">My day job, and four I took on myself. Each one went from a real problem to something live, and I stayed on after.</p>
+    </header>
 
-    <!-- Tixters -->
-    <article class="case" id="tixters">
-      <div class="case-head">
-        <h3 class="case-client">Tixters</h3>
-        <span class="case-status">Since Jun 2025</span>
-      </div>
-      <p class="case-tag">Built for a long-established US event promoter — Tixters itself is a newer platform, built from the ground up for their next event season.</p>
-      <p>They had no internal engineering team and needed a ticketing platform live before their next event season. I scoped the project, secured funding, and set the technical direction — then owned delivery from first brief through launch, with weekly client check-ins the whole way. What shipped is four apps on one shared backend: an organizer dashboard, an admin operations panel, buyer checkout, and door check-in, with Stripe Connect payouts, QR ticketing via SendGrid, sub-second door scanning, seat maps, and real-time sales analytics.</p>
-      <p class="case-result">Live and processing real tickets within six months of kickoff. Zero downtime at live US events since. I've stayed on as technical lead and delivery owner.</p>
-      <p class="stack-line">Rails 7.2, GraphQL, PostgreSQL, Stripe Connect; React, Apollo, MUI</p>
-    </article>
-
-    <!-- Feather Footwear -->
-    <article class="case" id="feather">
-      <div class="case-head">
-        <h3 class="case-client">Feather Footwear</h3>
-        <span class="case-status">Since Sep 2025</span>
-      </div>
-      <p class="case-tag">Co-founded and Lahore-based. Women's sneakers, loafers and party shoes.
-      <!-- TODO: Arham to confirm currency/timeframe for ~$2M/mo gross sales figure, then add as a real stat -->
-      </p>
-      <p>I co-founded this with a simple brief to myself: go from nothing to a live, sellable store fast, with paid acquisition that didn't bleed money from day one. I led the full digitalization — brand identity, store build, and paid media, in parallel — and set up server-side ad tracking before the first ad ever ran, so spend decisions had real data behind them from the start. Built as a mobile-first custom Shopify theme, since over 80% of traffic is mobile, with Meta Conversions API, Klaviyo flows, and product-level sales analysis feeding ad budget decisions.</p>
-      <p class="case-result">First sale three days after launch. Profitable within four months, 8.7× Meta Ads ROAS. I'm still co-founder — the build and the business decisions both.</p>
-      <p class="stack-line">Shopify, Klaviyo, Meta Ads &amp; Conversions API, GA4, Looker Studio</p>
-    </article>
-
-    <!-- Malik Landscape & Designs -->
-    <article class="case" id="malik">
-      <div class="case-head">
-        <h3 class="case-client">Malik Landscape &amp; Designs</h3>
-        <span class="case-status">Since May 2026</span>
-      </div>
-      <p class="case-tag">Houston landscaping and hardscaping company, established 2003, 500+ projects, 5.0 Google rating.</p>
-      <p>The owner didn't want a one-off website — he wanted more customers and someone outside the business to think through marketing, promotions, and the decisions behind growth with him. That's the mandate I'm acting on: an outsourced business and growth partner, where the site is one deliverable, not the whole engagement. It's a new build with a project gallery pulled live from the company's YouTube channel, live Google reviews, and quote forms that email the owner and log every lead to a tracked sheet.</p>
-      <p class="case-result">Site's live. Marketing, promotions, and growth decisions are handled as an ongoing partner — not a handoff I disappeared after.</p>
-      <p class="stack-line">Next.js 14, TypeScript, Tailwind CSS; YouTube Data API, Google Places API</p>
-    </article>
-
-    <!-- NWP / PMC Managed IT -->
-    <article class="case" id="nwp">
-      <div class="case-head">
-        <h3 class="case-client">NWP Group &amp; PMC</h3>
-        <span class="case-status">Since Apr 2026</span>
-      </div>
-      <p class="case-tag">Houston fuel distribution, convenience store and restaurant group, and a payroll firm.</p>
-      <p>No internal IT function existed, staff depended on a legacy system, and there were security gaps that needed closing — with no team to run any of it. I built the IT support management function from scratch: hired the support staff, set up the portals support runs through, and held scope and contract disputes in writing while keeping the relationship intact. On the ground, that meant procuring and imaging 22 laptops, removing a legacy VDI dependency so staff could finally work natively, staffing a help desk covering US business hours, and writing the IT support SOP myself.</p>
-      <p class="case-result">Legacy VDI dependency gone. Help desk running US hours. Procedures documented and handed off — not stuck in anyone's head.</p>
-      <p class="stack-line">SonicWall SSL-VPN, Cloudflare WAF, Microsoft 365, Sage 100</p>
-    </article>
-
-  </div>
-</section>
-
-<section id="how">
-  <div class="wrap">
-    <div class="section-head how-head">
-      <h2 class="section-title">How this actually goes</h2>
-    </div>
-    <p class="how-copy">It starts with a conversation, not a pitch deck — what you're trying to build, what's constraining you, whether I'm actually a fit. If it is, I map the problem and tell you plainly what's feasible before anything gets built, then deliver in prioritized chunks with regular check-ins. You're talking to the person doing the work, start to finish, not a rep who hands you off. Terms and scope get worked out after that first conversation, around what you're actually trying to build — I don't run off a rate card.</p>
-  </div>
-</section>
-
-<section id="about">
-  <div class="wrap">
-    <div class="section-head">
-      <h2 class="section-title">About me</h2>
-    </div>
-    <div class="about-grid">
-      <div class="about-copy">
-        <p>I'm Arham Jamshaid, based in Lahore, Pakistan, working US hours. I take technical and business problems from first conversation to a live, working product myself — for founders and operators who'd rather hand a problem to one accountable person than manage a hire or a vendor relationship.</p>
-        <p>I'm also a full-stack engineer at DeltaLabs, building features on a healthcare SaaS platform used by more than a million patients — which is where the hands-on engineering judgment behind these engagements comes from.</p>
-        <p>Before any of this, I spent two years digitalizing a family lending and asset-management business — mapping a fully manual, paper-based operation and replacing it with a system that stopped money leakage. That's the pattern across everything above: understand the business first, then build what it actually needs.</p>
-      </div>
-      <div>
-        <ul class="skill-list">
-          <li><span class="role">Engineering</span> Rails, React, GraphQL, Postgres</li>
-          <li><span class="role">Product &amp; delivery</span> Scoping, roadmap, stakeholder management</li>
-          <li><span class="role">Growth &amp; analytics</span> Paid acquisition, conversion, reporting</li>
-          <li><span class="role">Business ops</span> Budgeting, vendor and contract management</li>
+    <div class="log" id="log">
+    <article class="contract" id="deltalabs">
+      <aside class="contract-meta">
+        <h3 class="contract-client">DeltaLabs</h3>
+        <p class="status"><span class="dot" aria-hidden="true"></span>Full-time, since Oct 2024</p>
+        <p class="stack">Rails, GraphQL, PostgreSQL with pgvector, Sidekiq, React, TypeScript, React Native (Expo), OpenAI and Claude APIs</p>
+      </aside>
+      <div class="contract-body">
+        <p class="contract-who">My day job. A clinical decision-support platform that US hospitals and health systems use to write, review and publish care guidance, and that clinicians use at the bedside, inside the EHR and on mobile.</p>
+        <h4>The job</h4>
+        <p>Full-stack engineer across the whole product: the Rails and GraphQL backend, the React authoring app, the point-of-care app clinicians open from inside the EHR, and the React Native mobile app. Most of what I build, I own end to end, from the database schema to the screen.</p>
+        <h4>What I've shipped</h4>
+        <ul>
+          <li><strong>AI features in production.</strong> Quiz generation from clinical content, AI-suggested publishing details (descriptions, labels, search terms), release notes written from a diff between the draft and published versions, an AI summary in the publication email, and an antibiogram import that turns a raw CSV into structured data with a review step.</li>
+          <li><strong>A complete overhaul of the mobile app.</strong> Every screen moved to a new design system with light and dark themes, a React Native upgrade, faster pathway loading, a drawer reachable from every tab, and rebuilt notifications.</li>
+          <li><strong>Quizzes and assignments, end to end.</strong> Schema, API, authoring, assignment tracking, and a quiz step clinicians reach inside the content itself.</li>
+          <li><strong>A rebuilt publishing workflow.</strong> The publish wizard, attestation for draft and published versions, and review reminders.</li>
+          <li><strong>The upkeep nobody sees.</strong> Material UI 5 to 6 to 7, every drag-and-drop surface moved to dnd-kit, jQuery removed, and a shared-packages cleanup, part of it with a teammate, that deleted about 13,000 lines of dead code.</li>
         </ul>
-        <div class="credentials">
-          <span class="pill">BS Computer Science, UCP</span>
-          <span class="pill">Full-stack Engineer, DeltaLabs</span>
-          <span class="pill">Lahore, Pakistan (US hours)</span>
-        </div>
+        <h4>Where it stands</h4>
+        <p class="outcome">Still there, and building what comes next: AI search that answers questions strictly from a hospital's own published content.</p>
       </div>
+    </article>
+
+    <article class="contract" id="tixters">
+      <aside class="contract-meta">
+        <h3 class="contract-client">Tixters</h3>
+        <p class="status"><span class="dot" aria-hidden="true"></span>Ongoing, since Jun 2025</p>
+        <p class="stack">Rails 7.2, GraphQL, PostgreSQL, Stripe Connect, React, Apollo, MUI</p>
+      </aside>
+      <div class="contract-body">
+        <p class="contract-who">Built for a long-established US event promoter. Tixters itself is a newer platform, built from the ground up for their next event season.</p>
+        <h4>The job</h4>
+        <p>They had no internal engineering team and needed a ticketing platform live before their next event season. I scoped the project, secured funding, and set the technical direction, then owned delivery from first brief through launch, with weekly client check-ins the whole way. What shipped is four apps on one shared backend: an organizer dashboard, an admin operations panel, buyer checkout, and door check-in, with Stripe Connect payouts, QR ticketing via SendGrid, sub-second door scanning, seat maps, and real-time sales analytics.</p>
+        <h4>Where it stands</h4>
+        <p class="outcome">Live and processing real tickets within six months of kickoff. Zero downtime at live US events since. I've stayed on as technical lead and delivery owner.</p>
+      </div>
+    </article>
+
+    <article class="contract" id="feather">
+      <aside class="contract-meta">
+        <h3 class="contract-client">Feather Footwear</h3>
+        <p class="status"><span class="dot" aria-hidden="true"></span>Ongoing, since Sep 2025</p>
+        <p class="stack">Shopify, Klaviyo, Meta Ads &amp; Conversions API, GA4, Looker Studio</p>
+      </aside>
+      <div class="contract-body">
+        <p class="contract-who">Co-founded, Lahore-based. Women's sneakers, loafers and party shoes.</p>
+        <h4>The job</h4>
+        <p>I co-founded this with a simple brief to myself: go from nothing to a live, sellable store fast, with paid acquisition that didn't bleed money from day one. I led the full digitalization (brand identity, store build, and paid media, in parallel) and set up server-side ad tracking before the first ad ever ran, so spend decisions had real data behind them from the start. Built as a mobile-first custom Shopify theme, since over 80% of traffic is mobile, with Meta Conversions API, Klaviyo flows, and product-level sales analysis feeding ad budget decisions.</p>
+        <h4>Where it stands</h4>
+        <p class="outcome">First sale three days after launch. Profitable within four months, 8.7× Meta Ads ROAS. I'm still co-founder, on the build and the business decisions both.</p>
+      </div>
+    </article>
+
+    <article class="contract" id="malik">
+      <aside class="contract-meta">
+        <h3 class="contract-client">Malik Landscape &amp; Designs</h3>
+        <p class="status"><span class="dot" aria-hidden="true"></span>Ongoing, since May 2026</p>
+        <p class="stack">Next.js 14, TypeScript, Tailwind CSS, YouTube Data API, Google Places API</p>
+      </aside>
+      <div class="contract-body">
+        <p class="contract-who">Houston landscaping and hardscaping company, established 2003, 500+ projects, 5.0 Google rating.</p>
+        <h4>The job</h4>
+        <p>The owner didn't want a one-off website. He wanted more customers, and someone outside the business to think through marketing, promotions, and the decisions behind growth with him. That's the mandate I'm acting on: an outsourced business and growth partner, where the site is one deliverable, not the whole engagement. It's a new build with a project gallery pulled live from the company's YouTube channel, live Google reviews, and quote forms that email the owner and log every lead to a tracked sheet.</p>
+        <h4>Where it stands</h4>
+        <p class="outcome">Site's live. Marketing, promotions, and growth decisions are handled as an ongoing partner, not a handoff I disappeared after.</p>
+      </div>
+    </article>
+
+    <article class="contract" id="nwp">
+      <aside class="contract-meta">
+        <h3 class="contract-client">NWP Group &amp; PMC</h3>
+        <p class="status"><span class="dot" aria-hidden="true"></span>Ongoing, since Apr 2026</p>
+        <p class="stack">SonicWall SSL-VPN, Cloudflare WAF, Microsoft 365, Sage 100</p>
+      </aside>
+      <div class="contract-body">
+        <p class="contract-who">Houston fuel distribution, convenience store and restaurant group, and a payroll firm.</p>
+        <h4>The job</h4>
+        <p>No internal IT function existed, staff depended on a legacy system, and there were security gaps that needed closing, with no team to run any of it. I built the IT support management function from scratch: hired the support staff, set up the portals support runs through, and held scope and contract disputes in writing while keeping the relationship intact. On the ground, that meant procuring and imaging 22 laptops, removing a legacy VDI dependency so staff could finally work natively, staffing a help desk covering US business hours, and writing the IT support SOP myself.</p>
+        <h4>Where it stands</h4>
+        <p class="outcome">Legacy VDI dependency gone. Help desk running US hours. Procedures documented and handed off, not stuck in anyone's head.</p>
+      </div>
+    </article>
     </div>
   </div>
 </section>
 
-<section id="contact">
+<section id="how" class="how">
   <div class="wrap">
-    <div class="contact-box">
-      <h2 class="section-title">Got something that needs building, or growing?</h2>
-      <p class="section-desc">Tell me what it is and where it's stuck. I'll tell you plainly whether I'm a fit.</p>
-      <a class="btn btn-primary" href="mailto:arhamj951@gmail.com?subject=Hello">Say hello</a>
-      <div class="contact-meta">
-        arhamj951@gmail.com<br>
-        Lahore, Pakistan (US hours)<br>
-        <a href="https://linkedin.com/in/arham-jamshaid-595529261">LinkedIn</a> / <a href="https://github.com/arhamj951">GitHub</a>
-      </div>
+    <h2 class="section-title">How I work</h2>
+    <div class="principle">
+      <p>I work AI-first, but I don't start with AI. I start with the business: the problem, how it's being solved today, and why it's done that way. I watch how people actually work before I make any claims or propose a new process.</p>
+      <p>Changing a process, or adding a new one, doesn't make things better unless it's carefully made. Done carelessly, it creates friction, productivity drops, and growth slows or stops. So I change what needs changing, and leave what works alone.</p>
+    </div>
+    <h3 class="steps-title">How a contract goes</h3>
+    <ol class="steps">
+      <li><strong>A conversation, not a pitch deck.</strong> What you're trying to build, what's constraining you, and whether I'm actually a fit.</li>
+      <li><strong>A plain answer.</strong> I map the problem and tell you what's feasible before anything gets built. Terms and scope get worked out around that, not off a rate card.</li>
+      <li><strong>Delivery in priority order.</strong> Regular check-ins, and you're talking to the person doing the work, start to finish.</li>
+    </ol>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap about-grid">
+    <div class="about-copy">
+      <h2 class="section-title">About me</h2>
+      <p>I'm Arham Jamshaid, based in Lahore, Pakistan, and open to work with teams anywhere in the world. I take technical and business problems from first conversation to a live, working product myself, for founders and operators who'd rather hand a problem to one accountable person than manage a hire or a vendor relationship.</p>
+      <p>I'm also a full-stack engineer at DeltaLabs, building a healthcare platform used by US hospitals and clinicians. That's where the hands-on engineering judgment behind these contracts comes from.</p>
+      <p>Before any of this, back in 2022 and 2023, I digitalized a family lending and asset-management business, before AI tools were part of the job. I mapped a fully manual, paper-based operation and replaced it with a system that stopped money leakage. That's the pattern across everything above. Understand the business first, then build what it actually needs.</p>
+      <p class="offclock">Off the clock: The Witcher, One Piece, and anything with a quiet professional at the centre of it.</p>
+    </div>
+    <div class="disciplines">
+      <h3 class="disc-title">Three disciplines</h3>
+      <ul>
+        <li><svg viewBox="0 0 30 24" aria-hidden="true"><path d="M8 22 L16 2"/></svg><span><strong>Engineering</strong>Rails, React, GraphQL, Postgres</span></li>
+        <li><svg viewBox="0 0 30 24" aria-hidden="true"><path d="M4 22 L12 2 M14 22 L22 2"/></svg><span><strong>Delivery &amp; operations</strong>Scoping, roadmaps, stakeholders, budgets, vendors and contracts</span></li>
+        <li><svg viewBox="0 0 30 24" aria-hidden="true"><path d="M2 22 L10 2 M10 22 L18 2 M18 22 L26 2"/></svg><span><strong>Growth</strong>Paid acquisition, conversion, reporting</span></li>
+      </ul>
+      <p class="creds">BS Computer Science, UCP<br>Full-stack Engineer, DeltaLabs<br>Lahore, Pakistan. Open to work worldwide</p>
     </div>
   </div>
 </section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2 class="contact-title">Got something that needs building, or growing?</h2>
+    <p class="section-desc">Tell me what it is and where it's stuck. I'll tell you plainly whether I'm a fit.</p>
+    <a class="btn btn-primary" href="mailto:arhamj951@gmail.com?subject=Hello">Say hello</a>
+    <p class="contact-meta">
+      <a href="mailto:arhamj951@gmail.com">arhamj951@gmail.com</a><br>
+      <a href="https://linkedin.com/in/arham-jamshaid-595529261">LinkedIn</a>, <a href="https://github.com/arhamj951">GitHub</a>
+    </p>
+  </div>
+</section>
+
+</main>
 
 <footer class="site-footer">
   <div class="wrap">&copy; <span id="year"></span> Arham Jamshaid</div>
 </footer>
 
+<button class="keeper-launch" id="keeperLaunch" type="button" aria-expanded="false" aria-controls="keeper">
+  <svg class="mark" viewBox="0 0 30 24" aria-hidden="true"><path d="M4 22 L12 2 M12 22 L20 2 M20 22 L28 2"/></svg>
+  <span>Post a contract</span>
+</button>
+<section class="keeper" id="keeper" role="dialog" aria-modal="false" aria-labelledby="keeperTitle" hidden>
+  <header class="keeper-head">
+    <div>
+      <h2 class="keeper-title" id="keeperTitle">The contract board</h2>
+      <p class="keeper-sub">The Keeper answers. Usually.</p>
+    </div>
+    <button class="keeper-close" id="keeperClose" type="button" aria-label="Close the contract board">&times;</button>
+  </header>
+  <div class="keeper-log" id="keeperLog" aria-live="polite"></div>
+  <div class="keeper-chips" id="keeperChips"></div>
+  <form class="keeper-form" id="keeperForm">
+    <label class="visually-hidden" for="keeperInput">Describe your problem</label>
+    <input id="keeperInput" type="text" maxlength="600" autocomplete="off" placeholder="Describe the beast…">
+    <button type="submit" aria-label="Send">Send</button>
+  </form>
+  <p class="keeper-note">AI replies can be wrong. Anything that matters, confirm with Arham.</p>
+</section>
+
 <script src="script.js"></script>
+<script src="keeper.js"></script>
 </body>
 </html>
