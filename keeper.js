@@ -141,11 +141,35 @@
     history.push({ role: 'assistant', content: reply });
     if (contract) contractCard(contract.title, contract.summary);
     busy = false;
-    input.focus();
+    if (desktop() || document.activeElement === input) input.focus();
   }
+
+  const desktop = () => matchMedia('(min-width: 641px)').matches;
+
+  // On phones the chat is a full-screen sheet. Keep it sized to the visible area so the
+  // on-screen keyboard never covers the input.
+  const vv = window.visualViewport;
+  const fit = () => {
+    if (panel.hidden || desktop() || !vv) { panel.style.removeProperty('--vvh'); panel.style.removeProperty('--vvt'); return; }
+    panel.style.setProperty('--vvh', `${vv.height}px`);
+    panel.style.setProperty('--vvt', `${vv.offsetTop}px`);
+    log.scrollTop = log.scrollHeight;
+  };
+  vv?.addEventListener('resize', fit);
+  vv?.addEventListener('scroll', fit);
+
+  // On phones, tuck the launcher away while it would cover the hero buttons or the contact section.
+  const covered = new Set();
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach((e) => (e.isIntersecting ? covered.add(e.target) : covered.delete(e.target)));
+    launch.classList.toggle('tucked', !desktop() && covered.size > 0);
+  });
+  document.querySelectorAll('.hero-ctas, #contact .btn').forEach((el) => io.observe(el));
 
   const open = () => {
     panel.hidden = false;
+    document.documentElement.classList.add('keeper-open');
+    fit();
     launch.setAttribute('aria-expanded', 'true');
     launch.classList.add('hidden');
     if (!started) {
@@ -153,10 +177,12 @@
       bubble('bot', "Hm. Another one with a problem. Good, that's the only kind I see. What's hunting your business?");
       showChips(STARTERS);
     }
-    input.focus();
+    if (desktop()) input.focus();
   };
   const close = () => {
     panel.hidden = true;
+    document.documentElement.classList.remove('keeper-open');
+    fit();
     launch.setAttribute('aria-expanded', 'false');
     launch.classList.remove('hidden');
     launch.focus();
