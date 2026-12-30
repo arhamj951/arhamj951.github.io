@@ -239,6 +239,9 @@ main > .hero { display: grid; grid-template-columns: 1.08fr 1fr; gap: 1rem 2.5re
 .test > p { margin: 0 0 1.2rem; color: var(--soft); }
 .runs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem 1.4rem; }
 .runs p { margin: .7rem 0 0; color: var(--soft); font-size: .9688rem; line-height: 1.5; }
+.built-list + .fine { margin-top: 1.1rem; }
+.runs .links { display: flex; gap: 1.1rem; margin-top: .5rem; }
+.runs .links a { padding: .15rem 0; color: var(--text); }
 .runs strong { display: block; color: var(--key); font: 600 1.4rem/1.25 var(--head); }
 .runs .btn[aria-pressed="true"] { background: var(--data); border-color: transparent; color: #06201B; }
 .runs .btn:disabled { opacity: .6; cursor: default; }
@@ -312,7 +315,7 @@ main > .hero { display: grid; grid-template-columns: 1.08fr 1fr; gap: 1rem 2.5re
 .about p { font-size: .9688rem; }
 .about div > p:last-child { margin: 0; }
 .skills { display: grid; gap: .55rem; margin: 0; font-size: .9375rem; line-height: 1.5; }
-.skills div { display: grid; grid-template-columns: 4.2rem 1fr; }
+.skills div { display: grid; grid-template-columns: 5.4rem 1fr; }
 .skills dt { color: var(--ct); font-weight: 600; }
 .skills dd { margin: 0; color: var(--soft); }
 main { padding-bottom: 6.5rem; }

@@ -24,10 +24,10 @@
 
   // Choosing a role lights its layers and lists matching work
   const MATCHES = {
-    full: [['#deltalabs', 'Quizzes, from the schema to the screens'], ['#feather-ops', "Feather Ops, a shop's orders and stock"]],
-    front: [['#deltalabs', 'Version compare and the mobile overhaul'], ['#malik', 'A live Next.js site for a Houston company']],
-    back: [['#feather-ops', 'Shopify and courier sync in Node.js'], ['#deltalabs', 'Rails, GraphQL and PostgreSQL in production']],
-    ai: [['#deltalabs', 'AI answers for clinicians, using Claude'], ['#demos', 'AI demos you can try right now']],
+    full: [['#deltalabs', 'Quizzes, end to end from PostgreSQL to React'], ['#feather-ops', 'Feather Ops, a real-time operations platform']],
+    front: [['#deltalabs', 'React and React Native in production'], ['#malik', 'A Next.js site that updates itself']],
+    back: [['#feather-ops', 'Real-time API integrations in Node.js'], ['#deltalabs', 'Rails, GraphQL and PostgreSQL in production']],
+    ai: [['#deltalabs', 'AI features in production, and a RAG assistant'], ['#demos', 'AI apps you can try right now']],
   };
   const scene = byId('scene'), roles = byId('roles'), matches = byId('matches');
   const setRole = (role) => {
@@ -76,9 +76,9 @@
   const SIZE = 5;
   const CODES = ['{}', '=>', '&&', '[]', '++', '</>'];
   const LAYERS = [
-    { id: 'data', name: 'Data', goal: 2, picks: 4, win: 'Data layer open. I wrote the PostgreSQL schema for a whole quiz feature by hand.' },
-    { id: 'api', name: 'API', goal: 3, picks: 5, win: 'API layer open. Rails and GraphQL at work, plus Shopify and courier sync in Node.js.' },
-    { id: 'screen', name: 'Screen', goal: 3, picks: 5, win: 'Screen layer open. React and React Native, on a platform with more than one million patients.' },
+    { id: 'data', name: 'Database', goal: 2, picks: 4, win: 'Database layer open. I designed the PostgreSQL data model behind a full quizzes product.' },
+    { id: 'api', name: 'Backend', goal: 3, picks: 5, win: 'Backend layer open. Rails and GraphQL APIs in production, plus real-time integrations in Node.js.' },
+    { id: 'screen', name: 'Frontend', goal: 3, picks: 5, win: 'Frontend layer open. React and React Native, on a platform with more than one million patients.' },
   ];
   const stage = byId('stage'), idle = byId('hudIdle'), play = byId('hudPlay'), matrix = byId('matrix');
   const title = byId('hackTitle'), saidBox = byId('hackSaid'), nextBox = byId('hackNext'), hint = byId('hackHint');
