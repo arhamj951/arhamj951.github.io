@@ -1,296 +1,345 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Arham Jamshaid — Software Developer &amp; Technical Generalist</title>
-<meta name="description" content="I build and grow the things founders and operators need — technical, operational, or go-to-market. Based in Lahore, Pakistan.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arham Jamshaid, full-stack developer</title>
+<meta name="description" content="Full-stack developer in Lahore, Pakistan. React, TypeScript, Ruby on Rails, GraphQL and Node.js, with AI features in production.">
+<meta name="theme-color" content="#11161D">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Arham Jamshaid, full-stack developer">
+<meta property="og:description" content="React, TypeScript, Ruby on Rails, GraphQL and Node.js, with AI features in production.">
+<meta property="og:url" content="https://arhamj951.github.io/">
+<meta property="og:image" content="https://arhamj951.github.io/img/arham.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..900;1,62..125,300..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Gabarito:wght@600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<script>try { if (localStorage.getItem('theme') === 'light') { document.documentElement.dataset.theme = 'light'; document.querySelector('meta[name="theme-color"]').content = '#E6ECF4'; } } catch {}</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="glow" aria-hidden="true"></div>
 
-<header class="site-nav">
-  <div class="nav-inner" id="navInner">
-    <a class="brand" href="#top" aria-label="Arham Jamshaid, back to top">
-      <svg class="mark" viewBox="0 0 30 24" aria-hidden="true"><path d="M4 22 L12 2 M12 22 L20 2 M20 22 L28 2"/></svg>
-      <span>Arham Jamshaid</span>
-    </a>
-    <nav class="links" aria-label="Main">
-      <a href="#work">Contracts</a>
-      <a href="#open-source">Open source</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobilePanel">Menu</button>
-  </div>
-  <div class="mobile-panel" id="mobilePanel">
-    <a href="#work">Contracts</a>
-    <a href="#open-source">Open source</a>
+<div class="fade" aria-hidden="true"></div>
+<header class="bar">
+  <a class="name" href="#main">Arham Jamshaid</a>
+  <nav aria-label="Sections">
+    <a href="#results">Results</a>
+    <a href="#work">Work</a>
+    <a href="#demos">Demos</a>
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
-  </div>
+  </nav>
+  <button class="theme" id="theme" type="button" aria-label="Switch to light theme">
+    <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+  </button>
 </header>
 
-<main id="top">
-
-<section class="hero" id="hero">
-  <div class="hero-glow" aria-hidden="true"></div>
-  <div class="wrap">
-    <p class="hero-byline">Lahore, Pakistan. Software developer and technical generalist.</p>
-    <div class="cut" aria-label="I build the things people need built, then stick around to grow them." role="heading" aria-level="1">
-      <span class="cut-a" aria-hidden="true">I build the things people need built, then stick around to grow them.</span>
-      <span class="cut-b" aria-hidden="true">I build the things people need built, then stick around to grow them.</span>
-      <svg class="cut-line" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="-2" y1="74" x2="102" y2="36"/></svg>
-      <svg class="cut-trail" aria-hidden="true"><line/></svg>
-    </div>
-    <p class="cut-hint" aria-hidden="true">Drag across the headline to cut it.</p>
-    <div class="hero-foot">
-      <p class="hero-sub">You deal with me directly — no account manager, no ticket queue. Open to full-time, contract, or partner work: technical, operational, or go-to-market.</p>
-      <div class="hero-ctas">
-        <a href="mailto:arhamj951@gmail.com" class="btn btn-primary">Say hello</a>
-        <a href="#work" class="btn btn-ghost">See the contracts</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="now">
-  <div class="wrap now-grid">
-    <h2 class="now-title">On the board right now</h2>
-    <ul class="now-list">
-      <li><a href="#tixters">Tixters</a> Ticketing platform for a US event promoter. Live six months after kickoff, zero downtime since.</li>
-      <li><a href="#feather">Feather Footwear</a> DTC shoe brand I co-founded. Profitable within four months, 8.7× on Meta Ads.</li>
-      <li><a href="#malik">Malik Landscape &amp; Designs</a> Outsourced growth and business partner since May 2026.</li>
-      <li><a href="#nwp">NWP Group &amp; PMC</a> Built their managed IT function from scratch since April 2026.</li>
-      <li class="now-day">Day job: full-stack engineer at <a href="#deltalabs">DeltaLabs</a>, on a healthcare platform used by US hospitals and clinicians.</li>
-    </ul>
-  </div>
-</section>
-
-<section id="work" class="work">
-  <div class="wrap">
-    <header class="section-head">
-      <h2 class="section-title">Contracts taken</h2>
-      <p class="section-desc">My day job, and four I took on myself. Each one went from a real problem to something live, and I stayed on after.</p>
-    </header>
-
-    <div class="log" id="log">
-    <article class="contract" id="deltalabs">
-      <aside class="contract-meta">
-        <h3 class="contract-client">DeltaLabs</h3>
-        <p class="status"><span class="dot" aria-hidden="true"></span>Full-time, since Oct 2024</p>
-        <p class="stack">Rails, GraphQL, PostgreSQL with pgvector, Sidekiq, React, TypeScript, React Native (Expo), OpenAI and Claude APIs</p>
-      </aside>
-      <div class="contract-body">
-        <p class="contract-who">My day job. A clinical decision-support platform that US hospitals and health systems use to write, review and publish care guidance, and that clinicians use at the bedside, inside the EHR and on mobile.</p>
-        <h4>The job</h4>
-        <p>Full-stack engineer across the whole product: the Rails and GraphQL backend, the React authoring app, the point-of-care app clinicians open from inside the EHR, and the React Native mobile app. Most of what I build, I own end to end, from the database schema to the screen.</p>
-        <h4>What I've shipped</h4>
-        <ul>
-          <li><strong>AI features in production.</strong> Quiz generation from clinical content, AI-suggested publishing details (descriptions, labels, search terms), release notes written from a diff between the draft and published versions, an AI summary in the publication email, and an antibiogram import that turns a raw CSV into structured data with a review step.</li>
-          <li><strong>A complete overhaul of the mobile app.</strong> Every screen moved to a new design system with light and dark themes, a React Native upgrade, faster pathway loading, a drawer reachable from every tab, and rebuilt notifications.</li>
-          <li><strong>Quizzes and assignments, end to end.</strong> Schema, API, authoring, assignment tracking, and a quiz step clinicians reach inside the content itself.</li>
-          <li><strong>A rebuilt publishing workflow.</strong> The publish wizard, attestation for draft and published versions, and review reminders.</li>
-          <li><strong>The upkeep nobody sees.</strong> Material UI 5 to 6 to 7, every drag-and-drop surface moved to dnd-kit, jQuery removed, and a shared-packages cleanup, part of it with a teammate, that deleted about 13,000 lines of dead code.</li>
-        </ul>
-        <h4>Where it stands</h4>
-        <p class="outcome">Still there, and building what comes next: AI search that answers questions strictly from a hospital's own published content.</p>
-      </div>
-    </article>
-
-    <article class="contract" id="tixters">
-      <aside class="contract-meta">
-        <h3 class="contract-client">Tixters</h3>
-        <p class="status"><span class="dot" aria-hidden="true"></span>Ongoing, since Jun 2025</p>
-        <p class="stack">Rails 7.2, GraphQL, PostgreSQL, Stripe Connect, React, Apollo, MUI</p>
-      </aside>
-      <div class="contract-body">
-        <p class="contract-who">Built for a long-established US event promoter. Tixters itself is a newer platform, built from the ground up for their next event season.</p>
-        <h4>The job</h4>
-        <p>They had no internal engineering team and needed a ticketing platform live before their next event season. I scoped the project, secured funding, and set the technical direction, then owned delivery from first brief through launch, with weekly client check-ins the whole way. What shipped is four apps on one shared backend: an organizer dashboard, an admin operations panel, buyer checkout, and door check-in, with Stripe Connect payouts, QR ticketing via SendGrid, sub-second door scanning, seat maps, and real-time sales analytics.</p>
-        <h4>Where it stands</h4>
-        <p class="outcome">Live and processing real tickets within six months of kickoff. Zero downtime at live US events since. I've stayed on as technical lead and delivery owner.</p>
-      </div>
-    </article>
-
-    <article class="contract" id="feather">
-      <aside class="contract-meta">
-        <h3 class="contract-client">Feather Footwear</h3>
-        <p class="status"><span class="dot" aria-hidden="true"></span>Ongoing, since Sep 2025</p>
-        <p class="stack">Shopify, Klaviyo, Meta Ads &amp; Conversions API, GA4, Looker Studio</p>
-      </aside>
-      <div class="contract-body">
-        <p class="contract-who">Co-founded, Lahore-based. Women's sneakers, loafers and party shoes.</p>
-        <h4>The job</h4>
-        <p>I co-founded this with a simple brief to myself: go from nothing to a live, sellable store fast, with paid acquisition that didn't bleed money from day one. I led the full digitalization (brand identity, store build, and paid media, in parallel) and set up server-side ad tracking before the first ad ever ran, so spend decisions had real data behind them from the start. Built as a mobile-first custom Shopify theme, since over 80% of traffic is mobile, with Meta Conversions API, Klaviyo flows, and product-level sales analysis feeding ad budget decisions.</p>
-        <h4>Where it stands</h4>
-        <p class="outcome">First sale three days after launch. Profitable within four months, 8.7× Meta Ads ROAS. I'm still co-founder, on the build and the business decisions both.</p>
-      </div>
-    </article>
-
-    <article class="contract" id="malik">
-      <aside class="contract-meta">
-        <h3 class="contract-client">Malik Landscape &amp; Designs</h3>
-        <p class="status"><span class="dot" aria-hidden="true"></span>Ongoing, since May 2026</p>
-        <p class="stack">Next.js 14, TypeScript, Tailwind CSS, YouTube Data API, Google Places API</p>
-      </aside>
-      <div class="contract-body">
-        <p class="contract-who">Houston landscaping and hardscaping company, established 2003, 500+ projects, 5.0 Google rating.</p>
-        <h4>The job</h4>
-        <p>The owner didn't want a one-off website. He wanted more customers, and someone outside the business to think through marketing, promotions, and the decisions behind growth with him. That's the mandate I'm acting on: an outsourced business and growth partner, where the site is one deliverable, not the whole engagement. It's a new build with a project gallery pulled live from the company's YouTube channel, live Google reviews, and quote forms that email the owner and log every lead to a tracked sheet.</p>
-        <h4>Where it stands</h4>
-        <p class="outcome">Site's live. Marketing, promotions, and growth decisions are handled as an ongoing partner, not a handoff I disappeared after.</p>
-      </div>
-    </article>
-
-    <article class="contract" id="nwp">
-      <aside class="contract-meta">
-        <h3 class="contract-client">NWP Group &amp; PMC</h3>
-        <p class="status"><span class="dot" aria-hidden="true"></span>Ongoing, since Apr 2026</p>
-        <p class="stack">SonicWall SSL-VPN, Cloudflare WAF, Microsoft 365, Sage 100</p>
-      </aside>
-      <div class="contract-body">
-        <p class="contract-who">Houston fuel distribution, convenience store and restaurant group, and a payroll firm.</p>
-        <h4>The job</h4>
-        <p>No internal IT function existed, staff depended on a legacy system, and there were security gaps that needed closing, with no team to run any of it. I built the IT support management function from scratch: hired the support staff, set up the portals support runs through, and held scope and contract disputes in writing while keeping the relationship intact. On the ground, that meant procuring and imaging 22 laptops, removing a legacy VDI dependency so staff could finally work natively, staffing a help desk covering US business hours, and writing the IT support SOP myself.</p>
-        <h4>Where it stands</h4>
-        <p class="outcome">Legacy VDI dependency gone. Help desk running US hours. Procedures documented and handed off, not stuck in anyone's head.</p>
-      </div>
-    </article>
-    </div>
-  </div>
-</section>
-
-<section id="open-source" class="oss">
-  <div class="wrap">
-    <header class="section-head">
-      <h2 class="section-title">Built in the open</h2>
-      <p class="section-desc">Small working apps, each rebuilt from scratch from a feature I've shipped in production. Every one has a live demo and its full code on GitHub.</p>
-    </header>
-    <ul class="oss-grid">
-      <li class="oss-card">
-        <h3>Release Notes Writer</h3>
-        <p>Edit a document, see exactly what changed, and publish with AI-written release notes.</p>
-        <div class="oss-links"><a class="btn btn-primary btn-sm" href="https://arhamj951.github.io/release-notes-writer/">Try it</a><a class="oss-code" href="https://github.com/arhamj951/release-notes-writer">Code</a></div>
-      </li>
-      <li class="oss-card">
-        <h3>Pathway Builder</h3>
-        <p>A React Flow flowchart editor with version history: track changes on the canvas, then build a new version by accepting or rejecting each change.</p>
-        <div class="oss-links"><a class="btn btn-primary btn-sm" href="https://arhamj951.github.io/pathway-builder/">Try it</a><a class="oss-code" href="https://github.com/arhamj951/pathway-builder">Code</a></div>
-      </li>
-      <li class="oss-card">
-        <h3>Quiz Maker</h3>
-        <p>Paste any article and get a quiz. Every answer is backed by a quote that code checks against the text.</p>
-        <div class="oss-links"><a class="btn btn-primary btn-sm" href="https://arhamj951.github.io/quiz-maker/">Try it</a><a class="oss-code" href="https://github.com/arhamj951/quiz-maker">Code</a></div>
-      </li>
-      <li class="oss-card">
-        <h3>Smart CSV Import</h3>
-        <p>Import a messy spreadsheet. Rules match columns first, AI second, and every row is checked.</p>
-        <div class="oss-links"><a class="btn btn-primary btn-sm" href="https://arhamj951.github.io/smart-csv-import/">Try it</a><a class="oss-code" href="https://github.com/arhamj951/smart-csv-import">Code</a></div>
-      </li>
-      <li class="oss-card">
-        <h3>Publish Flow</h3>
-        <p>A review and publishing workflow: sign-off wizard, approvals tied to versions, review reminders.</p>
-        <div class="oss-links"><a class="btn btn-primary btn-sm" href="https://arhamj951.github.io/publish-flow/">Try it</a><a class="oss-code" href="https://github.com/arhamj951/publish-flow">Code</a></div>
-      </li>
-      <li class="oss-card">
-        <h3>Ask the Docs</h3>
-        <p>A prototype of AI search that answers only from your own articles, with checked citations.</p>
-        <div class="oss-links"><a class="btn btn-primary btn-sm" href="https://arhamj951.github.io/ask-the-docs/">Try it</a><a class="oss-code" href="https://github.com/arhamj951/ask-the-docs">Code</a></div>
-      </li>
-      <li class="oss-card oss-lib">
-        <h3>semantic-changelog</h3>
-        <p>The change-detection engine behind Release Notes Writer, as a TypeScript library with a Claude adapter.</p>
-        <div class="oss-links"><a class="oss-code" href="https://github.com/arhamj951/semantic-changelog">Code</a></div>
-      </li>
-    </ul>
-  </div>
-</section>
-
-<section id="how" class="how">
-  <div class="wrap">
-    <h2 class="section-title">How I work</h2>
-    <div class="principle">
-      <p>I work AI-first, but I don't start with AI. I start with the business: the problem, how it's being solved today, and why it's done that way. I watch how people actually work before I make any claims or propose a new process.</p>
-      <p>Changing a process, or adding a new one, doesn't make things better unless it's carefully made. Done carelessly, it creates friction, productivity drops, and growth slows or stops. So I change what needs changing, and leave what works alone.</p>
-    </div>
-    <h3 class="steps-title">How a contract goes</h3>
-    <ol class="steps">
-      <li><strong>A conversation, not a pitch deck.</strong> What you're trying to build, what's constraining you, and whether I'm actually a fit.</li>
-      <li><strong>A plain answer.</strong> I map the problem and tell you what's feasible before anything gets built. Terms and scope get worked out around that, not off a rate card.</li>
-      <li><strong>Delivery in priority order.</strong> Regular check-ins, and you're talking to the person doing the work, start to finish.</li>
-    </ol>
-  </div>
-</section>
-
-<section id="about" class="about">
-  <div class="wrap about-grid">
-    <div class="about-copy">
-      <h2 class="section-title">About me</h2>
-      <p>I'm Arham Jamshaid, based in Lahore, Pakistan, and open to work with teams anywhere in the world. I take technical and business problems from first conversation to a live, working product myself, for founders and operators who'd rather hand a problem to one accountable person than manage a hire or a vendor relationship.</p>
-      <p>I'm also a full-stack engineer at DeltaLabs, building a healthcare platform used by US hospitals and clinicians. That's where the hands-on engineering judgment behind these contracts comes from.</p>
-      <p>Before any of this, back in 2022 and 2023, I digitalized a family lending and asset-management business, before AI tools were part of the job. I mapped a fully manual, paper-based operation and replaced it with a system that stopped money leakage. That's the pattern across everything above. Understand the business first, then build what it actually needs.</p>
-      <p class="offclock">Off the clock: The Witcher, One Piece, and anything with a quiet professional at the centre of it.</p>
-    </div>
-    <div class="disciplines">
-      <figure class="portrait">
-        <img src="img/arham.jpg" width="460" height="460" alt="Arham Jamshaid, in glasses, a black turtleneck and a brown tweed blazer" loading="lazy" decoding="async">
-      </figure>
-      <h3 class="disc-title">Three disciplines</h3>
-      <ul>
-        <li><svg viewBox="0 0 30 24" aria-hidden="true"><path d="M8 22 L16 2"/></svg><span><strong>Engineering</strong>Rails, React, GraphQL, Postgres</span></li>
-        <li><svg viewBox="0 0 30 24" aria-hidden="true"><path d="M4 22 L12 2 M14 22 L22 2"/></svg><span><strong>Delivery &amp; operations</strong>Scoping, roadmaps, stakeholders, budgets, vendors and contracts</span></li>
-        <li><svg viewBox="0 0 30 24" aria-hidden="true"><path d="M2 22 L10 2 M10 22 L18 2 M18 22 L26 2"/></svg><span><strong>Growth</strong>Paid acquisition, conversion, reporting</span></li>
+<main id="main" class="wrap">
+  <section class="hero">
+    <div>
+      <h1>I build the whole stack, and the AI that runs through it.</h1>
+      <p class="lede">I'm Arham, a full-stack developer in Lahore with 4+ years of experience. Right now I work on a US healthcare platform used by more than one million patients.</p>
+      <p class="actions">
+        <a class="btn btn-main" href="mailto:arhamj951@gmail.com">Email me</a>
+        <a class="btn" href="https://github.com/arhamj951">GitHub</a>
+        <a class="btn" href="https://linkedin.com/in/arham-jamshaid-595529261">LinkedIn</a>
+      </p>
+      <fieldset class="roles" id="roles">
+        <legend>What are you hiring for?</legend>
+        <div class="choices">
+          <label><input type="radio" name="role" value="full" checked><span>Full stack</span></label>
+          <label><input type="radio" name="role" value="front"><span>Frontend</span></label>
+          <label><input type="radio" name="role" value="back"><span>Backend</span></label>
+          <label><input type="radio" name="role" value="ai"><span>AI</span></label>
+        </div>
+      </fieldset>
+      <ul class="matches" id="matches" aria-live="polite" aria-label="Matching work">
+        <li><a href="#deltalabs">Quizzes, from the schema to the screens</a></li>
+        <li><a href="#feather-ops">Feather Ops, a shop's orders and stock</a></li>
       </ul>
-      <p class="creds">BS Computer Science, UCP<br>Full-stack Engineer, DeltaLabs<br>Lahore, Pakistan. Open to work worldwide</p>
     </div>
-  </div>
-</section>
+    <div class="stage" id="stage">
+    <div class="scene" id="scene" data-role="full" aria-hidden="true">
+      <div class="stack3d" id="stack3d">
+        <div class="ground" id="ground"><span class="car"></span><span class="car"></span><span class="car"></span></div>
+        <div class="slab data" data-pick="back" data-layer="data"><div class="face"><b>Data</b><div class="cells"><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i></div></div></div>
+        <div class="slab api" data-pick="back" data-layer="api"><div class="face"><b>API</b><svg viewBox="0 0 200 120"><path d="M10 30H70L100 60H190M10 90H70L100 60M100 60L130 25H190M100 60L130 95H190"/><circle cx="100" cy="60" r="11"/><circle cx="190" cy="25" r="6"/><circle cx="190" cy="60" r="6"/><circle cx="190" cy="95" r="6"/><circle cx="10" cy="30" r="6"/><circle cx="10" cy="90" r="6"/></svg></div></div>
+        <div class="slab screen" data-pick="front" data-layer="screen"><div class="face"><b>Screen</b><div class="ui"><i></i><i></i><i></i><i></i><i></i></div></div></div>
+        <span class="pulse"></span><span class="pulse"></span><span class="pulse"></span>
+        <div class="orb" data-pick="ai"><i>AI</i></div>
+      </div>
+    </div>
+      <div class="hud" id="hud">
+        <div class="hud-idle" id="hudIdle">
+          <button class="hack" id="hackGo" type="button">Hack my stack</button>
+          <p>Break through three layers to see what each one can do. Takes about a minute.</p>
+        </div>
+        <div class="hud-play" id="hudPlay" hidden>
+          <div class="hud-top">
+            <h2 id="hackTitle" tabindex="-1">Layer 1 of 3: Data</h2>
+            <button class="plain" id="hackHint" type="button">Hint</button>
+            <button class="plain" id="hackQuit" type="button">Quit</button>
+          </div>
+          <div class="hud-body">
+            <div class="matrix" id="matrix" role="group" aria-label="Code grid"></div>
+            <div class="hud-side">
+              <p>Find this code</p>
+              <div class="chips" id="hackGoal"></div>
+              <p>Your picks</p>
+              <div class="chips" id="hackPicks"></div>
+            </div>
+          </div>
+          <p class="hud-said" id="hackSaid" aria-live="polite"></p>
+          <p class="actions" id="hackNext" hidden></p>
+        </div>
+      </div>
+    </div>
+    <ul class="top glass" aria-label="Top results">
+      <li><a href="#wait"><b>29 s to 0.03 s</b><span>on a shop's slowest page</span></a></li>
+      <li><a href="#wins"><b>1M+ patients</b><span>use the platform I work on</span></a></li>
+      <li><a href="#wins"><b>Under 6 months</b><span>from kickoff to live ticket sales</span></a></li>
+      <li><a href="#tests"><b>10,000 rows</b><span>cleaned live in your browser</span></a></li>
+    </ul>
+  </section>
 
-<section id="contact" class="contact">
-  <div class="wrap">
-    <h2 class="contact-title">Got something that needs building, or growing?</h2>
-    <p class="section-desc">Tell me what it is and where it's stuck. I'll tell you plainly whether I'm a fit.</p>
-    <a class="btn btn-primary" href="mailto:arhamj951@gmail.com?subject=Hello">Say hello</a>
-    <p class="contact-meta">
-      <a href="mailto:arhamj951@gmail.com">arhamj951@gmail.com</a><br>
-      <a href="https://linkedin.com/in/arham-jamshaid-595529261">LinkedIn</a>, <a href="https://github.com/arhamj951">GitHub</a>
+  <section id="results">
+    <h2>Results you can check</h2>
+    <p class="intro">On Feather Ops, Tixters and the HR platform, I worked out the solutions and sat with the developers who built them.</p>
+    <div class="results-grid">
+      <article class="glass pad" id="wait">
+        <h3>A page that took 29 seconds now takes 0.03</h3>
+        <dl class="lanes">
+          <div><dt>Before</dt><dd><span class="lane"><i id="laneOld"></i></span><span class="clock" id="clockOld">29.1 s</span></dd></div>
+          <div><dt>After</dt><dd><span class="lane after"><i id="laneNew"></i></span><span class="clock">0.03 s</span></dd></div>
+        </dl>
+        <p>This is the cash page in Feather Ops, replayed at its real speed. The database was searching every courier receipt again for each order. One join now does it in a single pass.</p>
+        <p class="fine">Middle of three loads on a laptop, with 2,242 real orders.</p>
+        <button class="btn" id="replay" type="button">Replay</button>
+      </article>
+      <article class="glass pad">
+        <h3>Less waiting, less waste</h3>
+        <ul class="bars">
+          <li>
+            <h4>How old the shop data can get</h4>
+            <p class="pair"><span class="lane"><i style="width:100%"></i></span><b><span class="sr">Before: </span>12 min</b></p>
+            <p class="pair after"><span class="lane"><i style="width:8.3%"></i></span><b><span class="sr">After: </span>1 min</b></p>
+            <p>Feather Ops now checks every minute, and new orders arrive within seconds.</p>
+          </li>
+          <li>
+            <h4>First download of an HR platform</h4>
+            <p class="pair"><span class="lane"><i style="width:100%"></i></span><b><span class="sr">Before: </span>248 KB</b></p>
+            <p class="pair after"><span class="lane"><i style="width:51.2%"></i></span><b><span class="sr">After: </span>127 KB</b></p>
+            <p>Each of its 22 pages now loads only when someone opens it.</p>
+          </li>
+          <li>
+            <h4>Database writes a day</h4>
+            <p class="pair"><span class="lane"><i style="width:100%"></i></span><b><span class="sr">Before: </span>120,000</b></p>
+            <p class="pair after"><span class="lane"><i style="width:16.7%"></i></span><b><span class="sr">After: </span>20,000</b></p>
+            <p>Feather Ops skips rows that haven't changed. Estimated from its schedule.</p>
+          </li>
+        </ul>
+      </article>
+    </div>
+
+    <h3 class="sub">Problems solved</h3>
+    <ul class="fixes glass">
+      <li class="fixes-head" aria-hidden="true"><span></span><span>What went wrong</span><span>What happens now</span></li>
+      <li><em>Tixters payments</em><p class="was">A buyer whose card failed could lose their seat while trying again.</p><p class="now">The seat is held through every retry, and a late failure message can't undo a paid ticket.</p></li>
+      <li><em>Tixters seat maps</em><p class="was">Two apps each had their own copy of the seat map, and the copies drifted apart.</p><p class="now">One shared seat map runs in all three apps, so a fix is made once.</p></li>
+      <li><em>Feather Ops numbers</em><p class="was">Staff need to trust the cash and stock figures on screen.</p><p class="now">More than 10,000 automatic checks compare them with the shop and courier records.</p></li>
+      <li><em>Feather Ops updates</em><p class="was">A bad update could stop the shop's daily work.</p><p class="now">If an update doesn't answer in 30 seconds, the last good version comes back by itself.</p></li>
+    </ul>
+
+    <article class="glass pad test" id="tests">
+      <h3>Run my code on your device</h3>
+      <p>These are the real engines from my open-source apps. The results below come from your browser, not a recording.</p>
+      <ul class="runs" id="runs">
+        <li><button class="btn" type="button" data-test="rows">Clean 10,000 rows</button><p aria-live="polite">A messy customer file, from Smart CSV Import.</p></li>
+        <li><button class="btn" type="button" data-test="search">Search 5,000 passages</button><p aria-live="polite">Find the one right answer, from Ask the Docs.</p></li>
+        <li><button class="btn" type="button" data-test="flows">Compare 5,000 steps</button><p aria-live="polite">Two versions of a flowchart, from Pathway Builder.</p></li>
+      </ul>
+      <div class="out" id="out" hidden></div>
+    </article>
+
+    <h3 class="sub" id="wins">Achievements</h3>
+    <ul class="wins glass">
+      <li><b>1,000,000+ patients</b><span>use the US healthcare platform I build at DeltaLabs, where I shipped an AI assistant that answers clinicians from their own hospital's protocols.</span></li>
+      <li><b>Database to screen</b><span>Designed and built a whole quizzes and assignments feature for clinicians, with the PostgreSQL written by hand.</span></li>
+      <li><b>Under 6 months</b><span>from kickoff to real tickets sold on Tixters. I led four apps on one backend, with no downtime at live events since.</span></li>
+      <li><b>First sale in 17 days</b><span>for Feather Footwear, the shoe brand I co-founded: two weeks to launch, three more days to sell.</span></li>
+      <li><b>Profitable in 4 months</b><span>at Feather Footwear, with 1.5 million rupees in sales and launch ads that returned 8.7 times their cost.</span></li>
+      <li><b>390 automated tests</b><span>in my six open-source apps. Clone any of them and run the tests yourself.</span></li>
+      <li><b>22 laptops</b><span>set up and rolled out for NWP Group in the US, along with the help desk I built and staffed to support them.</span></li>
+      <li><b>Paper to software</b><span>Replaced a family lending business's handwritten registers with a web app I wrote, which stopped money going missing.</span></li>
+    </ul>
+  </section>
+
+  <section id="work">
+    <h2>Work</h2>
+    <div class="work glass" id="projects">
+      <div class="tabs" role="tablist" aria-label="Projects" aria-orientation="vertical">
+          <button role="tab" id="tab-deltalabs" aria-controls="deltalabs" aria-selected="true"><b>DeltaLabs</b><span>Healthcare platform</span></button>
+          <button role="tab" id="tab-feather-ops" aria-controls="feather-ops" aria-selected="false" tabindex="-1"><b>Feather Ops</b><span>Shop operations</span></button>
+          <button role="tab" id="tab-malik" aria-controls="malik" aria-selected="false" tabindex="-1"><b>Malik Landscape</b><span>Live client site</span></button>
+          <button role="tab" id="tab-tixters" aria-controls="tixters" aria-selected="false" tabindex="-1"><b>Tixters</b><span>Ticketing platform</span></button>
+          <button role="tab" id="tab-nwp" aria-controls="nwp" aria-selected="false" tabindex="-1"><b>NWP Group</b><span>IT support</span></button>
+          <button role="tab" id="tab-lending" aria-controls="lending" aria-selected="false" tabindex="-1"><b>Lending tracker</b><span>Loans and assets</span></button>
+      </div>
+      <div class="projects">
+        <div class="project" id="deltalabs" role="tabpanel" aria-labelledby="tab-deltalabs" tabindex="0">
+          <h3>DeltaLabs</h3>
+          <p class="when">Software Developer, October 2024 to now</p>
+          <ul class="tags" aria-label="Layers I worked on"><li class="screen">Screen</li><li class="api">API</li><li class="data">Data</li><li class="ai">AI</li></ul>
+          <p>A platform where US hospitals write, review and publish their clinical guidance, used by more than one million patients. I work from the Rails and GraphQL API to the React and React Native apps.</p>
+          <ul class="built-list">
+            <li><b>AI answers for clinicians</b> Drawn from their own institution's protocols, using retrieval (RAG) and Claude.</li>
+            <li><b>Version compare</b> Tracked changes on a flowchart, accepted or rejected one by one.</li>
+            <li><b>Quizzes</b> The whole feature, from the PostgreSQL schema to the screens.</li>
+            <li><b>AI help for authors</b> Drafted quiz questions, labels and release notes.</li>
+            <li><b>Spreadsheet import</b> Raw hospital data into structured records, with a review step.</li>
+            <li><b>Mobile overhaul</b> New design system, two themes and faster loading.</li>
+          </ul>
+        </div>
+        <div class="project" id="feather-ops" role="tabpanel" aria-labelledby="tab-feather-ops" tabindex="0">
+          <h3>Feather Ops</h3>
+          <p class="when">Co-founder and technical lead, Feather Footwear</p>
+          <ul class="tags" aria-label="Layers I worked on"><li class="screen">Screen</li><li class="api">API</li><li class="data">Data</li></ul>
+          <p>The system that runs a Lahore shoe brand I co-founded. I worked out the solutions and built them side by side with another developer.</p>
+          <div class="flow" id="flow">
+            <span>Shopify</span><i aria-hidden="true"></i><span class="hub">Feather Ops</span><i aria-hidden="true"></i><span>PostEx courier</span>
+          </div>
+          <p>Orders, parcels, payments and stock stay in sync. It covers confirmation, dispatch, returns, exchanges and cash-on-delivery reconciliation, with a login for each role.</p>
+          <p class="fine">TypeScript, Node.js, Hono and SQLite on a Linux server, with automated tests, automatic rollback and nightly off-site backups.</p>
+        </div>
+        <div class="project" id="malik" role="tabpanel" aria-labelledby="tab-malik" tabindex="0">
+          <h3>Malik Landscape</h3>
+          <p class="when">Client website, May 2026 to now</p>
+          <ul class="tags" aria-label="Layers I worked on"><li class="screen">Screen</li><li class="api">API</li></ul>
+          <div class="beside">
+            <div>
+              <p>A live site for a Houston landscaping company. The gallery fills itself from YouTube, Google reviews load live, and every quote request is emailed and logged.</p>
+              <p>I built it in Next.js, TypeScript and Tailwind CSS, with some later additions by teammates.</p>
+              <p><a href="https://maliklandscapeanddesigns.com">See the live site</a></p>
+            </div>
+            <img src="img/malik.jpg" width="1270" height="676" alt="Home page of the Malik Landscape and Designs website" loading="lazy" decoding="async">
+          </div>
+        </div>
+        <div class="project" id="tixters" role="tabpanel" aria-labelledby="tab-tixters" tabindex="0">
+          <h3>Tixters</h3>
+          <p class="when">Project lead, June 2025 to now</p>
+          <ul class="tags" aria-label="Layers I worked on"><li class="screen">Screen</li></ul>
+          <p>Ticketing for a US event promoter: organizer dashboard, admin panel, checkout and door check-in on one backend. I put the team together and ran scope, budget, timelines and the client relationship.</p>
+          <p>The team wrote the backend. I contributed the sign-up page and early dashboard screens in React, and wrote the documentation. It sold real tickets within six months of kickoff.</p>
+        </div>
+        <div class="project" id="nwp" role="tabpanel" aria-labelledby="tab-nwp" tabindex="0">
+          <h3>NWP Group</h3>
+          <p class="when">IT services lead, April 2026 to now</p>
+          <p>A Houston fuel, convenience store and restaurant group with no IT support of its own. I hired the support team, set up their portals and wrote their procedures.</p>
+          <p>I also led the rollout of 22 laptops and moved staff off a legacy remote desktop.</p>
+        </div>
+        <div class="project" id="lending" role="tabpanel" aria-labelledby="tab-lending" tabindex="0">
+          <h3>Lending tracker</h3>
+          <p class="when">Family business, 2022 to 2023</p>
+          <ul class="tags" aria-label="Layers I worked on"><li class="screen">Screen</li><li class="api">API</li><li class="data">Data</li></ul>
+          <p>I mapped how the business worked, then wrote the app that replaced its handwritten registers for loans, assets, invoices and payments.</p>
+          <p class="fine">React, Node.js, Express and MongoDB.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="demos">
+    <h2>Play with my open-source apps</h2>
+    <p class="lede">Small versions of the kinds of features I build at work, written from scratch.</p>
+    <ul class="tiles">
+      <li class="tile screen">
+        <a class="shot" href="https://arhamj951.github.io/pathway-builder/" tabindex="-1" aria-hidden="true"><img src="img/pathway-builder.jpg" width="960" height="600" alt="" loading="lazy" decoding="async"></a>
+        <h3>Pathway Builder</h3>
+        <p>Draw a flowchart, walk through it, and compare any two versions.</p>
+        <p class="links"><a href="https://arhamj951.github.io/pathway-builder/" aria-label="Open Pathway Builder">Open</a> <a href="https://github.com/arhamj951/pathway-builder" aria-label="Code for Pathway Builder">Code</a></p>
+      </li>
+      <li class="tile ai">
+        <a class="shot" href="https://arhamj951.github.io/ask-the-docs/" tabindex="-1" aria-hidden="true"><img src="img/ask-the-docs.jpg" width="960" height="600" alt="" loading="lazy" decoding="async"></a>
+        <h3>Ask the Docs</h3>
+        <p>Answers from your own articles, showing how each was found.</p>
+        <p class="links"><a href="https://arhamj951.github.io/ask-the-docs/" aria-label="Open Ask the Docs">Open</a> <a href="https://github.com/arhamj951/ask-the-docs" aria-label="Code for Ask the Docs">Code</a></p>
+      </li>
+      <li class="tile ai">
+        <a class="shot" href="https://arhamj951.github.io/release-notes-writer/" tabindex="-1" aria-hidden="true"><img src="img/release-notes-writer.jpg" width="960" height="600" alt="" loading="lazy" decoding="async"></a>
+        <h3>Release Notes Writer</h3>
+        <p>Edit a document and publish it with AI-written notes.</p>
+        <p class="links"><a href="https://arhamj951.github.io/release-notes-writer/" aria-label="Open Release Notes Writer">Open</a> <a href="https://github.com/arhamj951/release-notes-writer" aria-label="Code for Release Notes Writer">Code</a></p>
+      </li>
+      <li class="tile ai">
+        <a class="shot" href="https://arhamj951.github.io/quiz-maker/" tabindex="-1" aria-hidden="true"><img src="img/quiz-maker.jpg" width="960" height="600" alt="" loading="lazy" decoding="async"></a>
+        <h3>Quiz Maker</h3>
+        <p>Turns an article into a quiz and checks every quote.</p>
+        <p class="links"><a href="https://arhamj951.github.io/quiz-maker/" aria-label="Open Quiz Maker">Open</a> <a href="https://github.com/arhamj951/quiz-maker" aria-label="Code for Quiz Maker">Code</a></p>
+      </li>
+      <li class="tile data">
+        <a class="shot" href="https://arhamj951.github.io/smart-csv-import/" tabindex="-1" aria-hidden="true"><img src="img/smart-csv-import.jpg" width="960" height="600" alt="" loading="lazy" decoding="async"></a>
+        <h3>Smart CSV Import</h3>
+        <p>Cleans a messy spreadsheet of up to 50,000 rows.</p>
+        <p class="links"><a href="https://arhamj951.github.io/smart-csv-import/" aria-label="Open Smart CSV Import">Open</a> <a href="https://github.com/arhamj951/smart-csv-import" aria-label="Code for Smart CSV Import">Code</a></p>
+      </li>
+      <li class="tile screen">
+        <a class="shot" href="https://arhamj951.github.io/publish-flow/" tabindex="-1" aria-hidden="true"><img src="img/publish-flow.jpg" width="960" height="600" alt="" loading="lazy" decoding="async"></a>
+        <h3>Publish Flow</h3>
+        <p>Review, sign-off and publishing with reminders.</p>
+        <p class="links"><a href="https://arhamj951.github.io/publish-flow/" aria-label="Open Publish Flow">Open</a> <a href="https://github.com/arhamj951/publish-flow" aria-label="Code for Publish Flow">Code</a></p>
+      </li>
+    </ul>
+    <p>There's also <a href="https://github.com/arhamj951/semantic-changelog">semantic-changelog</a>, my TypeScript library that finds what changed between two documents and has AI word it.</p>
+  </section>
+
+  <section id="about" class="about glass pad">
+    <img src="img/arham.jpg" width="920" height="920" alt="Arham Jamshaid, in glasses, a black turtleneck and a brown tweed blazer" loading="lazy">
+    <div>
+      <h2>I start with how people work today</h2>
+      <p>I learn how the job is done now and why, change what needs changing, and leave the rest alone. I work AI-first, in what I build and how I build it.</p>
+      <p>I studied Computer Science at the University of Central Punjab. Off the clock I'm gaming, with The Witcher 3 as my all-time favourite. There's also One Piece, psychology and philosophy.</p>
+    </div>
+    <dl class="skills">
+      <div class="screen"><dt>Screen</dt><dd>React, TypeScript, Next.js, React Native, React Flow, Apollo Client, Redux, Zustand, Tailwind CSS, MUI</dd></div>
+      <div class="api"><dt>API</dt><dd>Ruby on Rails, GraphQL, Node.js, Express, Hono</dd></div>
+      <div class="data"><dt>Data</dt><dd>PostgreSQL, MongoDB, SQLite</dd></div>
+      <div class="ai"><dt>AI</dt><dd>Claude and OpenAI APIs, retrieval (RAG), structured outputs</dd></div>
+    </dl>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Have a developer role to fill?</h2>
+    <p>I'm open to working with teams anywhere in the world.</p>
+    <p class="actions">
+      <a class="btn btn-main" href="mailto:arhamj951@gmail.com">Email me</a>
+      <a class="btn" href="https://linkedin.com/in/arham-jamshaid-595529261">LinkedIn</a>
+      <a class="btn" href="https://github.com/arhamj951">GitHub</a>
     </p>
-  </div>
-</section>
-
+    <p class="fine address">arhamj951@gmail.com</p>
+  </section>
 </main>
 
-<footer class="site-footer">
-  <div class="wrap">&copy; <span id="year"></span> Arham Jamshaid</div>
-</footer>
-
-<button class="keeper-launch" id="keeperLaunch" type="button" aria-expanded="false" aria-controls="keeper">
-  <svg class="mark" viewBox="0 0 30 24" aria-hidden="true"><path d="M4 22 L12 2 M12 22 L20 2 M20 22 L28 2"/></svg>
-  <span>Post a contract</span>
-</button>
-<section class="keeper" id="keeper" role="dialog" aria-modal="false" aria-labelledby="keeperTitle" hidden>
-  <header class="keeper-head">
-    <div>
-      <h2 class="keeper-title" id="keeperTitle">The contract board</h2>
-      <p class="keeper-sub">The Keeper answers. Usually.</p>
-    </div>
-    <button class="keeper-close" id="keeperClose" type="button" aria-label="Close the contract board">&times;</button>
+<button class="ask-launch" id="askLaunch" type="button" aria-expanded="false" aria-controls="ask">Ask about my work</button>
+<section class="ask" id="ask" role="dialog" aria-labelledby="askTitle" hidden>
+  <header class="ask-head">
+    <h2 id="askTitle">Ask about my work</h2>
+    <button class="ask-close" id="askClose" type="button" aria-label="Close chat">&times;</button>
   </header>
-  <div class="keeper-log" id="keeperLog" aria-live="polite"></div>
-  <div class="keeper-chips" id="keeperChips"></div>
-  <form class="keeper-form" id="keeperForm">
-    <label class="visually-hidden" for="keeperInput">Describe your problem</label>
-    <input id="keeperInput" type="text" maxlength="600" autocomplete="off" placeholder="Describe the beast…">
-    <button type="submit" aria-label="Send">Send</button>
+  <div class="ask-log" id="askLog" role="log" tabindex="0" aria-label="Conversation"></div>
+  <div class="ask-chips" id="askChips"></div>
+  <form class="ask-form" id="askForm">
+    <label class="sr" for="askInput">Your question</label>
+    <input id="askInput" type="text" maxlength="600" autocomplete="off" placeholder="What has he built in Rails?">
+    <button type="submit">Send</button>
   </form>
-  <p class="keeper-note">AI replies can be wrong. Anything that matters, confirm with Arham.</p>
+  <p class="ask-note">An AI answers here and can be wrong. Email me about anything important.</p>
 </section>
 
-<script src="script.js"></script>
-<script src="keeper.js"></script>
+<script src="lens.js" defer></script>
+<script src="site.js"></script>
 </body>
 </html>

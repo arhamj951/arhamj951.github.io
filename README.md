@@ -1,45 +1,39 @@
-# Arham Jamshaid — Portfolio
+# Arham Jamshaid, portfolio
 
-**🔗 Live site: [arhamj951.github.io](https://arhamj951.github.io)**
+Live site: [arhamj951.github.io](https://arhamj951.github.io)
 
-Personal portfolio of Arham Jamshaid, a software developer and technical generalist based in Lahore, Pakistan. I build the things people need built, then stick around to grow them: technical, operational, or go-to-market work.
+The portfolio of Arham Jamshaid, a full-stack developer in Lahore, Pakistan. Visitors pick the kind of role they're hiring for, and a small 3D stack lights up the matching layers.
 
-## What's on the site
+## Files
 
-- **Now**: what I'm currently working on
-- **Work**: case studies, including:
-  - **Tixters**: a ticketing platform built for a US event promoter
-  - **Feather Footwear**: a DTC shoe brand I co-founded
-  - **Malik Landscape & Designs**: outsourced growth and business partnership
-  - **NWP Group & PMC**: a managed IT function built from scratch
-- **About**: background and how I work
-- **Contact**: [get in touch](https://arhamj951.github.io/#contact)
-
-## Tech
-
-Plain static HTML, CSS, and JavaScript with no build step, hosted on GitHub Pages.
+Plain HTML, CSS and JavaScript on GitHub Pages, with no build step.
 
 ```
-index.html               # the page
-styles.css               # styles
-script.js                # mobile menu behaviour
-assets/                  # SVG artwork
-mockups/                 # design explorations
-DESIGN-PHILOSOPHY.md     # the visual direction behind the site
-DEPLOY.md                # GitHub Pages deployment notes
+index.html     the page
+styles.css     styles, with a dark and a light theme
+site.js        the 3D stack and its game, the measured results, the project tabs and the chat
+lens.js        bends the page behind the floating glass, in Chromium browsers
+engines-worker.js  runs and times the speed tests
+engines.js     engines from three of my apps, bundled for the speed tests
+engines.src.ts  what engines.js is built from
+favicon.svg    tab icon
+img/           portrait and project screenshots
 ```
 
-## Running locally
+The chat calls a Cloudflare Worker, so no keys are stored here. If the worker is unavailable, the chat gives short prepared answers.
 
-Open `index.html` in a browser, or serve the folder:
+## Run it locally
 
 ```bash
-python3 -m http.server 8000
-# then visit http://localhost:8000
+python3 -m http.server 8080
 ```
 
-## Elsewhere
+Then open http://localhost:8080. The chat worker accepts requests from this port.
 
-- [Portfolio](https://arhamj951.github.io)
-- [LinkedIn](https://linkedin.com/in/arham-jamshaid-595529261)
-- [GitHub](https://github.com/arhamj951)
+## Rebuild the speed tests
+
+Clone [smart-csv-import](https://github.com/arhamj951/smart-csv-import), [ask-the-docs](https://github.com/arhamj951/ask-the-docs) and [pathway-builder](https://github.com/arhamj951/pathway-builder) at the paths used in `engines.src.ts`. Then run this from an installed `smart-csv-import`:
+
+```bash
+npx rolldown <path-to-this-repo>/engines.src.ts --file <path-to-this-repo>/engines.js --format esm --minify
+```
