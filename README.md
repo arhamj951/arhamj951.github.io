@@ -2,7 +2,7 @@
 
 Live site: [arhamj951.github.io](https://arhamj951.github.io)
 
-The portfolio of Arham Jamshaid, a full-stack developer in Lahore, Pakistan. Visitors pick the kind of role they're hiring for, and a small 3D stack lights up the matching layers.
+The portfolio of Arham Jamshaid, a full-stack developer. Visitors pick the kind of role they're hiring for, and a small 3D stack lights up the matching layers.
 
 ## Files
 

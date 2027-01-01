@@ -382,7 +382,7 @@
       return 'Feather Ops is an inventory and operations system for Feather Footwear. He worked out the solutions and built them side by side with another developer. It uses TypeScript, Node.js, Hono and SQLite, and syncs with Shopify and the PostEx courier API.';
     if (/contact|email|reach|hire/.test(t))
       return 'Email arhamj951@gmail.com. LinkedIn and GitHub links are at the bottom of the page.';
-    return 'Arham is a full-stack developer in Lahore: React, TypeScript, Ruby on Rails, GraphQL and Node.js, with AI features in production. The page above has the details, or email arhamj951@gmail.com.';
+    return 'Arham is a full-stack developer with 4+ years of experience: React, TypeScript, Ruby on Rails, GraphQL and Node.js, with AI features in production. The page above has the details, or email arhamj951@gmail.com.';
   };
 
   const ask = async () => {
